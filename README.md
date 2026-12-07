@@ -43,8 +43,8 @@ Still Gathering Statistics...
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/0baced9612b30907a2ba9aa9f56ecdef" target="_blank">🎮 最近我在玩…</a>
 ```text
-🎮 NARAKA: BLADEPOINT                🕘 124 hrs 43 mins
-🎮 Soundpad                          🕘 3 hrs 41 mins
+🎮 NARAKA: BLADEPOINT                🕘 114 hrs 23 mins
+🎮 Soundpad                          🕘 2 hrs 35 mins
 ```
 <!-- steam-box end -->
 
