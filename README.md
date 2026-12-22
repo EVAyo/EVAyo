@@ -32,7 +32,11 @@
 <!-- waka-box start -->
 #### <a href="https://gist.github.com/59f07abc8e083bfbb0b4fcd924b27fc1" target="_blank">📊 每周工作报告</a>
 ```text
-Still Gathering Statistics...
+Markdown        🕓 2h57m ████▉░░░░░░░░░░░░░░░░░░ 21.5%
+Other           🕓 2h1m  ███▍░░░░░░░░░░░░░░░░░░░ 14.8%
+SiYuan          🕓 1h47m ███░░░░░░░░░░░░░░░░░░░░ 13.1%
+Kotlin          🕓 1h19m ██▏░░░░░░░░░░░░░░░░░░░░  9.7%
+TypeScript      🕓 1h8m  █▉░░░░░░░░░░░░░░░░░░░░░  8.3%
 ```
 <!-- waka-box end -->
 
