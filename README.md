@@ -47,7 +47,7 @@ TypeScript      🕓 1h8m  █▉░░░░░░░░░░░░░░░�
 <!-- steam-box start -->
 #### <a href="https://gist.github.com/0baced9612b30907a2ba9aa9f56ecdef" target="_blank">🎮 最近我在玩…</a>
 ```text
-🎮 NARAKA: BLADEPOINT                🕘 55 hrs 15 mins
+🎮 NARAKA: BLADEPOINT                🕘 55 hrs 58 mins
 💻 Wallpaper Engine                  🕘 0 hrs 12 mins
 🎮 Soundpad                          🕘 0 hrs 7 mins
 ```
