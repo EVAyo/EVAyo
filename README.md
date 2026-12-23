@@ -59,7 +59,7 @@ Kotlin     🕓 1h19m ███▍░░░░░░░░░░░░░░░�
 </table>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-494%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-494%20hrs%204%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%204%20mins-blue?style=flat)
 
@@ -67,7 +67,7 @@ Kotlin     🕓 1h19m ███▍░░░░░░░░░░░░░░░�
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 32.4 MB GitHub 存储空间 
+> 📦  使用了 34.0 MB GitHub 存储空间 
  > 
 > 🚫 不开放招聘
  > 
@@ -102,46 +102,44 @@ Kotlin     🕓 1h19m ███▍░░░░░░░░░░░░░░░�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Markdown                 1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
-SiYuan                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
-Other                    1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
-TypeScript               1 hr 20 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-Kotlin                   1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
+Markdown                 1 hr 58 mins        ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
+JavaScript               1 hr 51 mins        ██████░░░░░░░░░░░░░░░░░░░   23.72 % 
+Kotlin                   1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+TypeScript               1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+SiYuan                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
 
 🔥 编辑器: 
-Claude Code              7 hrs 22 mins       █████████████████░░░░░░░░   67.62 % 
-SiYuan                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
-Codex Vscode             1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
-Sublime Text             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+Claude Code              3 hrs 28 mins       ███████████░░░░░░░░░░░░░░   44.30 % 
+Sublime Text             2 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   35.43 % 
+Codex Vscode             1 hr 2 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.37 % 
+SiYuan                   32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
 
 💻 操作系统: 
-Windows                  6 hrs 54 mins       ████████████████░░░░░░░░░   63.32 % 
-Linux                    2 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
-Unknown OS               1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Windows                  5 hrs 52 mins       ███████████████████░░░░░░   75.12 % 
+Linux                    1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.98 % 
+Unknown OS               32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 58 mins (82.32%)
+⏱ AI Coding Time: 7 hrs 17 mins (93.07%)
 
-✍️ 9,888 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,927 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 6,688,449 Input Tokens, 1,321,338 Output Tokens
+🔤 6,839,863 Input Tokens, 804,065 Output Tokens
 
-💵 $658.27 Estimated AI Cost This Week
+💵 $744.73 Estimated AI Cost This Week
 
-🧠 34 AI Sessions, 77 AI Prompts
+🧠 16 AI Sessions, 42 AI Prompts
 
-DeepSeek                 9,091 lines         ██████████████████████░░░   88.68 % 
-Tencent Hy               1,161 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
-Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Tencent Hy               1,237 lines         ██████████████░░░░░░░░░░░   55.57 % 
+DeepSeek                 989 lines           ███████████░░░░░░░░░░░░░░   44.43 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,611 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📄 Detailed Prompter — average 799 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -158,7 +156,7 @@ Rust                     3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-23 02:31:41 UTC
+ Last Updated on 2026-12-23 23:12:56 UTC
 <!--END_SECTION:waka-->
 
 <!--<img height="160px" src="https://github-readme-stats.vercel.app/api/wakatime?username=vesugier&langs_count=8&layout=compact" alt="My code frequency">-->
