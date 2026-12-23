@@ -59,40 +59,40 @@ TypeScript      🕓 1h8m  █▉░░░░░░░░░░░░░░░�
 </table>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-432%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-494%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-24%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-90%20hrs%204%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-1-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 21.5 MB GitHub 存储空间 
+> 📦  使用了 32.4 MB GitHub 存储空间 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 906 个公共仓库 
+> 📜 919 个公共仓库 
  > 
-> 🔑 11 个私人仓库 
+> 🔑 14 个私人仓库 
  > 
 **我是夜猫 🦉** 
 
 ```text
-🌞 早晨                     710 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.81 % 
-🌆 白天                     979 commits         ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
-🌃 傍晚                     1089 commits        ███████░░░░░░░░░░░░░░░░░░   27.32 % 
-🌙 晚上                     1208 commits        ████████░░░░░░░░░░░░░░░░░   30.31 % 
+🌞 早晨                     2516 commits        █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
+🌆 白天                     2883 commits        ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
+🌃 傍晚                     3185 commits        ███████░░░░░░░░░░░░░░░░░░   26.81 % 
+🌙 晚上                     3296 commits        ███████░░░░░░░░░░░░░░░░░░   27.74 % 
 ```
 📅 **星期三 时的我最有干劲** 
 
 ```text
-星期一                      579 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-星期二                      778 commits         █████░░░░░░░░░░░░░░░░░░░░   19.52 % 
-星期三                      816 commits         █████░░░░░░░░░░░░░░░░░░░░   20.47 % 
-星期四                      715 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-星期五                      364 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.13 % 
-星期六                      438 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
-星期日                      296 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.43 % 
+星期一                      1701 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
+星期二                      1882 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+星期三                      1968 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+星期四                      1885 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+星期五                      1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+星期六                      1410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+星期日                      1379 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
 ```
 
 
@@ -102,35 +102,63 @@ TypeScript      🕓 1h8m  █▉░░░░░░░░░░░░░░░�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-本周没有记录到任何活动
+Markdown                 1 hr 53 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+SiYuan                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Other                    1 hr 25 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
+TypeScript               1 hr 20 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
+Kotlin                   1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
 
 🔥 编辑器: 
-本周没有记录到任何活动
+Claude Code              7 hrs 22 mins       █████████████████░░░░░░░░   67.62 % 
+SiYuan                   1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Codex Vscode             1 hr 36 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.70 % 
+Sublime Text             7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
 
 💻 操作系统: 
-本周没有记录到任何活动
+Windows                  6 hrs 54 mins       ████████████████░░░░░░░░░   63.32 % 
+Linux                    2 hrs 12 mins       █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Unknown OS               1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 8 hrs 58 mins (82.32%)
+
+✍️ 9,888 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 6,688,449 Input Tokens, 1,321,338 Output Tokens
+
+💵 $658.27 Estimated AI Cost This Week
+
+🧠 34 AI Sessions, 77 AI Prompts
+
+DeepSeek                 9,091 lines         ██████████████████████░░░   88.68 % 
+Tencent Hy               1,161 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+Codex-Vscode             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 2,611 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
 
 ```text
-Python                   14 repos            █████████░░░░░░░░░░░░░░░░   35.00 % 
-HTML                     7 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
-JavaScript               6 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-TypeScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+Python                   14 repos            ████████░░░░░░░░░░░░░░░░░   31.11 % 
+JavaScript               8 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+HTML                     8 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.78 % 
+TypeScript               4 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+Rust                     3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
 ```
 
 
 
 
- Last Updated on 2026-10-29 07:08:28 UTC
+ Last Updated on 2026-12-23 02:31:41 UTC
 <!--END_SECTION:waka-->
 
 <!--<img height="160px" src="https://github-readme-stats.vercel.app/api/wakatime?username=vesugier&langs_count=8&layout=compact" alt="My code frequency">-->
