@@ -59,19 +59,19 @@ TypeScript  🕓 1h    █▉░░░░░░░░░░░░░░░░░
 </table>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-498%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-503%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-95%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-100%20hrs%2032%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-3-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 37.8 MB GitHub 存储空间 
+> 📦  使用了 38.2 MB GitHub 存储空间 
  > 
 > 🚫 不开放招聘
  > 
-> 📜 919 个公共仓库 
+> 📜 921 个公共仓库 
  > 
 > 🔑 14 个私人仓库 
  > 
@@ -102,47 +102,48 @@ TypeScript  🕓 1h    █▉░░░░░░░░░░░░░░░░░
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Markdown                 2 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   27.59 % 
-Kotlin                   1 hr 21 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-Python                   1 hr 16 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.39 % 
-Other                    1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.76 % 
-TypeScript               1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   11.34 % 
+Markdown                 3 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   23.72 % 
+Python                   2 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   18.34 % 
+Other                    2 hrs 1 min         ████░░░░░░░░░░░░░░░░░░░░░   14.77 % 
+Kotlin                   1 hr 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+TypeScript               1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.35 % 
 
 🔥 编辑器: 
-Claude Code              6 hrs 5 mins        █████████████████░░░░░░░░   68.53 % 
-Codex Vscode             2 hrs 23 mins       ███████░░░░░░░░░░░░░░░░░░   26.89 % 
-Sublime Text             21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
-SiYuan                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Claude Code              10 hrs 26 mins      ███████████████████░░░░░░   76.23 % 
+Codex Vscode             2 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   20.80 % 
+Sublime Text             21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+SiYuan                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 💻 操作系统: 
-Windows                  4 hrs 46 mins       █████████████░░░░░░░░░░░░   53.67 % 
-Linux                    4 hrs 4 mins        ███████████░░░░░░░░░░░░░░   45.84 % 
-Unknown OS               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Windows                  7 hrs 22 mins       █████████████░░░░░░░░░░░░   53.79 % 
+Linux                    6 hrs 17 mins       ███████████░░░░░░░░░░░░░░   45.89 % 
+Unknown OS               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 28 mins (95.42%)
+⏱ AI Coding Time: 13 hrs 17 mins (97.03%)
 
-✍️ 6,488 lines written by AI, 1,036 lines written by hand (86.23% AI-written)
+✍️ 11,109 lines written by AI, 1,036 lines written by hand (91.47% AI-written)
 
-🔤 8,692,118 Input Tokens, 1,412,804 Output Tokens
+🔤 16,410,377 Input Tokens, 2,516,419 Output Tokens
 
-💵 $656.96 Estimated AI Cost This Week
+💵 $1131.86 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 94 AI Prompts
+🧠 51 AI Sessions, 237 AI Prompts
 
-DeepSeek                 6,429 lines         ███████████████████████░░   93.79 % 
-V                        228 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
-GPT                      198 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+DeepSeek                 10,204 lines        ██████████████████████░░░   86.40 % 
+V                        1,006 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.52 % 
+GPT                      600 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.08 % 
 Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 86.23% of written lines came from AI
-📚 Verbose Prompter — average 3,346 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 35.78% of changed lines were hand-edited
+🤖 AI-Driven — 91.47% of written lines came from AI
+📚 Verbose Prompter — average 2,949 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 24.32% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
@@ -158,7 +159,7 @@ Rust                     3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-26 13:12:20 UTC
+ Last Updated on 2026-12-27 09:02:46 UTC
 <!--END_SECTION:waka-->
 
 <!--<img height="160px" src="https://github-readme-stats.vercel.app/api/wakatime?username=vesugier&langs_count=8&layout=compact" alt="My code frequency">-->
