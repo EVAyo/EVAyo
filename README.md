@@ -59,15 +59,15 @@ Rust        🕓 2h     █▍░░░░░░░░░░░░░░░░�
 </table>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-524%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-529%20hrs%2028%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-123%20hrs%2028%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-128%20hrs%2053%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-3-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 40.9 MB GitHub 存储空间 
+> 📦  使用了 41.6 MB GitHub 存储空间 
  > 
 > 🚫 不开放招聘
  > 
@@ -78,21 +78,21 @@ Rust        🕓 2h     █▍░░░░░░░░░░░░░░░░�
 **我是夜猫 🦉** 
 
 ```text
-🌞 早晨                     2516 commits        █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
-🌆 白天                     2883 commits        ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
-🌃 傍晚                     3185 commits        ███████░░░░░░░░░░░░░░░░░░   26.81 % 
-🌙 晚上                     3296 commits        ███████░░░░░░░░░░░░░░░░░░   27.74 % 
+🌞 早晨                     314 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
+🌆 白天                     548 commits         ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
+🌃 傍晚                     715 commits         ███████░░░░░░░░░░░░░░░░░░   28.74 % 
+🌙 晚上                     911 commits         █████████░░░░░░░░░░░░░░░░   36.62 % 
 ```
-📅 **星期三 时的我最有干劲** 
+📅 **星期四 时的我最有干劲** 
 
 ```text
-星期一                      1701 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
-星期二                      1882 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-星期三                      1968 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
-星期四                      1885 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-星期五                      1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-星期六                      1410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
-星期日                      1379 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
+星期一                      211 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
+星期二                      331 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+星期三                      456 commits         █████░░░░░░░░░░░░░░░░░░░░   18.33 % 
+星期四                      525 commits         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+星期五                      325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
+星期六                      407 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+星期日                      233 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
 ```
 
 
@@ -102,45 +102,45 @@ Rust        🕓 2h     █▍░░░░░░░░░░░░░░░░�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Python                   12 hrs 56 mins      █████████░░░░░░░░░░░░░░░░   35.97 % 
-Markdown                 7 hrs 10 mins       █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
-Other                    4 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
-JavaScript               2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
-Rust                     2 hrs               █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+Python                   12 hrs 20 mins      ████████░░░░░░░░░░░░░░░░░   32.47 % 
+Markdown                 7 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
+Rust                     5 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.54 % 
+Other                    3 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
+JavaScript               2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.58 % 
 
 🔥 编辑器: 
-Claude Code              31 hrs 52 mins      ██████████████████████░░░   88.53 % 
-Codex Vscode             3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.29 % 
-Sublime Text             25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Claude Code              35 hrs 45 mins      ████████████████████████░   94.04 % 
+Codex Vscode             1 hr 50 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
+Sublime Text             25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 
 💻 操作系统: 
-Linux                    26 hrs 28 mins      ██████████████████░░░░░░░   73.56 % 
-Windows                  9 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   26.44 % 
+Linux                    25 hrs 29 mins      █████████████████░░░░░░░░   67.05 % 
+Windows                  12 hrs 31 mins      ████████░░░░░░░░░░░░░░░░░   32.95 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 35 hrs 34 mins (98.83%)
+⏱ AI Coding Time: 37 hrs 36 mins (98.89%)
 
-✍️ 45,732 lines written by AI, 1,058 lines written by hand (97.74% AI-written)
+✍️ 44,410 lines written by AI, 1,058 lines written by hand (97.67% AI-written)
 
-🔤 46,585,753 Input Tokens, 7,539,429 Output Tokens
+🔤 43,605,943 Input Tokens, 7,432,376 Output Tokens
 
-💵 $2935.64 Estimated AI Cost This Week
+💵 $2817.39 Estimated AI Cost This Week
 
-🧠 152 AI Sessions, 647 AI Prompts
+🧠 160 AI Sessions, 707 AI Prompts
 
-DeepSeek                 41,816 lines        ██████████████████████░░░   89.80 % 
-V                        2,851 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   06.12 % 
-GPT                      1,901 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 % 
+DeepSeek                 39,938 lines        ██████████████████████░░░   86.94 % 
+V                        3,936 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+GPT                      2,063 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.74% of written lines came from AI
-📚 Verbose Prompter — average 5,066 characters per prompt
+🤖 AI-Driven — 97.67% of written lines came from AI
+📚 Verbose Prompter — average 5,197 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 7.48% of changed lines were hand-edited
+🚀 High AI Trust — 7.67% of changed lines were hand-edited
 ```
 
 **我最常使用 Python** 
@@ -156,7 +156,7 @@ Rust                     3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-31 02:55:08 UTC
+ Last Updated on 2027-01-01 00:40:04 UTC
 <!--END_SECTION:waka-->
 
 <!--<img height="160px" src="https://github-readme-stats.vercel.app/api/wakatime?username=vesugier&langs_count=8&layout=compact" alt="My code frequency">-->
