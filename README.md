@@ -63,11 +63,11 @@ JavaScript  🕓 2h31m  █▌░░░░░░░░░░░░░░░░�
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-136%20hrs%207%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-5-blue?style=flat)
 
 **🐱 我的 GitHub 数据** 
 
-> 📦  使用了 42.7 MB GitHub 存储空间 
+> 📦  使用了 42.9 MB GitHub 存储空间 
  > 
 > 🚫 不开放招聘
  > 
@@ -78,21 +78,21 @@ JavaScript  🕓 2h31m  █▌░░░░░░░░░░░░░░░░�
 **我是夜猫 🦉** 
 
 ```text
-🌞 早晨                     314 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
-🌆 白天                     548 commits         ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
-🌃 傍晚                     715 commits         ███████░░░░░░░░░░░░░░░░░░   28.74 % 
-🌙 晚上                     911 commits         █████████░░░░░░░░░░░░░░░░   36.62 % 
+🌞 早晨                     2516 commits        █████░░░░░░░░░░░░░░░░░░░░   21.18 % 
+🌆 白天                     2883 commits        ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
+🌃 傍晚                     3185 commits        ███████░░░░░░░░░░░░░░░░░░   26.81 % 
+🌙 晚上                     3296 commits        ███████░░░░░░░░░░░░░░░░░░   27.74 % 
 ```
-📅 **星期四 时的我最有干劲** 
+📅 **星期三 时的我最有干劲** 
 
 ```text
-星期一                      211 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
-星期二                      331 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-星期三                      456 commits         █████░░░░░░░░░░░░░░░░░░░░   18.33 % 
-星期四                      525 commits         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
-星期五                      325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
-星期六                      407 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-星期日                      233 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+星期一                      1701 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.32 % 
+星期二                      1882 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+星期三                      1968 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.57 % 
+星期四                      1885 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+星期五                      1655 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+星期六                      1410 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.87 % 
+星期日                      1379 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
 ```
 
 
@@ -157,7 +157,7 @@ Rust                     3 repos             ██░░░░░░░░░�
 
 
 
- Last Updated on 2027-01-02 03:40:05 UTC
+ Last Updated on 2027-01-02 11:46:30 UTC
 <!--END_SECTION:waka-->
 
 <!--<img height="160px" src="https://github-readme-stats.vercel.app/api/wakatime?username=vesugier&langs_count=8&layout=compact" alt="My code frequency">-->
